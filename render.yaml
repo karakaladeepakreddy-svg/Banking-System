@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ds4-banking-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: ADMIN_CODE
+        generateValue: true

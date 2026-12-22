@@ -1,0 +1,12 @@
+.git
+.vscode
+.venv
+.venv311
+logs
+**/venv
+**/.env
+**/*.db
+**/__pycache__
+**/node_modules
+**/build
+backend/static
